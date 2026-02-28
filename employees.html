@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadEmployees()">
+
+<div class="container">
+    <h2>Add Employee</h2>
+    <input id="empName" placeholder="Name">
+    <input id="empDept" placeholder="Department">
+    <input id="empRole" placeholder="Role">
+    <input id="empPhone" placeholder="Phone">
+    <button onclick="addEmployee()">Add</button>
+
+    <h2>Employee List</h2>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Role</th>
+            <th>Phone</th>
+        </tr>
+        <tbody id="empList"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
